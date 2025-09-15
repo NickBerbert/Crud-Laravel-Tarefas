@@ -117,17 +117,3 @@ php artisan serve
 - **Build Tools**: Vite
 
 ---
-
-## Contribuição
-
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/nova-funcionalidade`)
-3. Commit suas mudanças (`git commit -am 'Adiciona nova funcionalidade'`)
-4. Push para a branch (`git push origin feature/nova-funcionalidade`)
-5. Abra um Pull Request
-
----
-
-## Licença
-
-Este projeto é open-source e licenciado sob a [Licença MIT](LICENSE).
